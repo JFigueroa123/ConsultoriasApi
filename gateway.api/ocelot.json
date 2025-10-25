@@ -1,0 +1,202 @@
+{
+  "Routes": [
+    // ========================================
+    // Rutas del Microservicio de Seguridad/Usuarios (Puerto 7110)
+    // ========================================
+    {
+      "DownstreamPathTemplate": "/api/Seguridad",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7110
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Seguridad",
+      "UpstreamHttpMethod": [ "Post" ],
+      "SwaggerKey": "usuarios"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Usuarios",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7110
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Usuarios",
+      "UpstreamHttpMethod": [ "Get", "Post" ],
+      "SwaggerKey": "usuarios"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Usuarios/Tecnicos",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7110
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Usuarios/Tecnicos",
+      "UpstreamHttpMethod": [ "Get" ],
+      "SwaggerKey": "usuarios"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Usuarios/{idUsuario}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7110
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Usuarios/{idUsuario}",
+      "UpstreamHttpMethod": [ "Get" ],
+      "SwaggerKey": "usuarios"
+    },
+
+    // ========================================
+    // Rutas del Microservicio Consultorías (Puerto 7108)
+    // ========================================
+
+    // CLIENTES
+    {
+      "DownstreamPathTemplate": "/api/Clientes",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Clientes",
+      "UpstreamHttpMethod": [ "Get", "Post" ],
+      "SwaggerKey": "consultorias"
+    },
+    {
+      "DownstreamPathTemplate": "/api/Clientes/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Clientes/{id}",
+      "UpstreamHttpMethod": [ "Get", "Put", "Delete" ],
+      "SwaggerKey": "consultorias"
+    },
+
+    // ESTADOS
+    {
+      "DownstreamPathTemplate": "/api/Estados",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/Estados",
+      "UpstreamHttpMethod": [ "Get" ],
+      "SwaggerKey": "consultorias"
+    },
+
+    // OPCIONES MENU N1
+    {
+      "DownstreamPathTemplate": "/api/OpcionesMenuN1",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/OpcionesMenuN1",
+      "UpstreamHttpMethod": [ "Get" ],
+      "SwaggerKey": "consultorias"
+    },
+
+    // USUARIOS OPCIONES MENU N1
+    {
+      "DownstreamPathTemplate": "/api/UsuariosOpcionesMenuN1",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/UsuariosOpcionesMenuN1",
+      "UpstreamHttpMethod": [ "Get" ],
+      "SwaggerKey": "consultorias"
+    },
+    {
+      "DownstreamPathTemplate": "/api/UsuariosOpcionesMenuN1/{idUsuario}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/UsuariosOpcionesMenuN1/{idUsuario}",
+      "UpstreamHttpMethod": [ "Get" ],
+      "SwaggerKey": "consultorias"
+    },
+
+    // VISITAS CLIENTES
+    {
+      "DownstreamPathTemplate": "/api/VisitasClientes",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/VisitasClientes",
+      "UpstreamHttpMethod": [ "Get", "Post" ],
+      "SwaggerKey": "consultorias"
+    },
+    {
+      "DownstreamPathTemplate": "/api/VisitasClientes/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7108
+        }
+      ],
+      "UpstreamPathTemplate": "/api/VisitasClientes/{id}",
+      "UpstreamHttpMethod": [ "Get", "Put", "Delete" ],
+      "SwaggerKey": "consultorias"
+    }
+  ],
+  "SwaggerEndPoints": [
+    {
+      "Key": "usuarios",
+      "Config": [
+        {
+          "Name": "Usuarios y Seguridad API",
+          "Version": "v1",
+          "Url": "https://localhost:7110/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "consultorias",
+      "Config": [
+        {
+          "Name": "Consultorías API",
+          "Version": "v1",
+          "Url": "https://localhost:7108/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:5000"
+  }
+}

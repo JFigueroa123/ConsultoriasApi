@@ -1,0 +1,6 @@
+@Consultorias.Api_HostAddress = http://localhost:5196
+
+GET {{Consultorias.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

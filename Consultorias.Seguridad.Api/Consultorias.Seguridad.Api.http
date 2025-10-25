@@ -1,0 +1,6 @@
+@Consultorias.Seguridad.Api_HostAddress = http://localhost:5232
+
+GET {{Consultorias.Seguridad.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
